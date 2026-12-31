@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-night: #1a1423;
+  --color-plum: #3d314a;
+  --color-mauve: #684756;
+  --color-clay: #96705b;
+  --color-ice: #cde6f5;
+}
+
+#header a.active { color: var(--color-ice); font-weight: 700; }

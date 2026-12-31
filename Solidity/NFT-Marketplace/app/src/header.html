@@ -1,0 +1,32 @@
+<nav class="flex flex-wrap items-center justify-between gap-4 border-b border-mauve bg-plum p-4 text-white">
+    <a href="index.html" class="transition hover:scale-110">
+        <img src="img/logo2.png" width="50" height="50" alt="Home">
+    </a>
+
+    <button type="button" id="menu_button" class="cursor-pointer rounded border px-3 py-2 transition hover:bg-mauve md:hidden"
+            aria-label="Toggle menu" aria-controls="menu" aria-expanded="false">☰</button>
+
+    <div id="menu" class="hidden w-full flex-col gap-2 md:flex md:w-auto md:flex-1 md:flex-row md:items-center">
+        <a href="index.html" class="rounded-lg px-3 py-2 transition hover:bg-mauve hover:text-ice">Home</a>
+
+        <div class="group relative">
+            <button type="button" class="w-full cursor-pointer rounded-lg px-3 py-2 text-left transition group-hover:bg-mauve group-hover:text-ice">
+                Profile <span class="inline-block transition md:group-hover:rotate-180">▾</span>
+            </button>
+
+            <div class="pl-4 md:invisible md:absolute md:left-0 md:top-full md:z-10 md:w-48 md:pl-0 md:pt-2 md:opacity-0 md:transition-all md:group-focus-within:visible md:group-focus-within:opacity-100 md:group-hover:visible md:group-hover:opacity-100">
+                <div class="flex flex-col md:rounded-lg md:border md:border-mauve md:bg-night md:p-2 md:shadow-lg">
+                    <a href="mintedItems.html" class="rounded px-3 py-2 transition hover:bg-plum hover:text-ice">Owned Items</a>
+                    <a href="listedItems.html" class="rounded px-3 py-2 transition hover:bg-plum hover:text-ice">Listed Items</a>
+                </div>
+            </div>
+        </div>
+
+        <a href="mint.html" class="rounded-lg px-3 py-2 transition hover:bg-mauve hover:text-ice">Create</a>
+        <a href="explore.html" class="rounded-lg px-3 py-2 transition hover:bg-mauve hover:text-ice">Explore</a>
+
+        <button type="button" id="connect_wallet" class="cursor-pointer rounded-lg bg-ice px-4 py-2 font-medium text-night transition hover:-translate-y-0.5 hover:bg-white hover:shadow-lg md:ml-auto">
+            <span id="current_account">Connect Wallet</span>
+        </button>
+    </div>
+</nav>

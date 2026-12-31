@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sell NFT | AliZA-NFT</title>
+    <link href="css/output.css" rel="stylesheet">
+</head>
+
+<body class="flex min-h-screen flex-col bg-ice/30 text-night">
+
+    <header id="header"></header>
+
+    <main class="mx-auto w-full max-w-5xl flex-1 px-4 py-8">
+        <div class="grid gap-6 rounded-2xl bg-white p-5 shadow-xl md:grid-cols-2 md:gap-x-10 md:p-10">
+            <h1 class="text-3xl font-bold md:col-span-2">Sell NFT</h1>
+
+            <div class="flex flex-col gap-4 md:order-last">
+                <img id="asset-pic" src="#" alt="NFT image" class="max-h-96 w-full rounded-2xl object-contain">
+                <button type="button" id="sell"
+                        class="cursor-pointer rounded-lg bg-night px-6 py-3 text-lg font-medium text-white transition hover:bg-plum disabled:cursor-not-allowed disabled:opacity-60">List for Sale</button>
+            </div>
+
+            <div class="flex flex-col gap-4">
+                <label for="nft_price" class="font-medium">Price (POL) *</label>
+                <input id="nft_price" type="number" placeholder="Price in POL"
+                       class="rounded-lg border border-plum/30 px-4 py-3 outline-none focus:border-mauve focus:ring-2 focus:ring-mauve/30">
+
+                <label for="nft_name" class="font-medium">Name</label>
+                <input id="nft_name" type="text" disabled class="rounded-lg border border-plum/20 bg-plum/5 px-4 py-3">
+
+                <label for="nft_description" class="font-medium">Description</label>
+                <textarea id="nft_description" rows="5" disabled class="rounded-lg border border-plum/20 bg-plum/5 px-4 py-3"></textarea>
+            </div>
+        </div>
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.16.0/dist/ethers.umd.min.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/sell.js"></script>
+</body>
+</html>

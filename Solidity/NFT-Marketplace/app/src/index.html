@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">   
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NFT Marketplace</title>
+    <link href="css/output.css" rel="stylesheet">
+</head>
+
+<body class="flex min-h-screen flex-col bg-ice/30 text-night">
+
+    <header id="header"></header>
+
+    <main class="mx-auto grid w-full max-w-6xl flex-1 content-center gap-8 px-5 py-10 md:grid-cols-2 md:py-16">
+        <div class="md:self-end">
+            <h1 class="mb-4 text-3xl font-bold md:text-5xl">Mint your NFTs without Mint fee on <span class="text-mauve">AliZA-NFT</span></h1>
+            <p class="text-plum">AliZA-NFT is an NFT marketplace. Trade NFTs instantly with only 2% Platform Fee.</p>
+        </div>
+
+        <img src="img/back.png" alt="NFT artwork"
+     class="aspect-[64/95] w-3/4 max-w-xs justify-self-center rounded-t-2xl object-cover shadow-xl md:col-start-2 md:row-span-2 md:row-start-1 md:max-w-sm md:self-center">
+        <div class="grid gap-3 md:flex md:self-start">
+            <a href="explore.html" class="rounded-lg bg-night px-8 py-3 text-center text-lg font-medium text-white hover:bg-plum">Explore</a>
+            <a href="mint.html" class="rounded-lg bg-mauve px-8 py-3 text-center text-lg font-medium text-white hover:bg-plum">Create</a>
+        </div>
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.16.0/dist/ethers.umd.min.js"></script>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
