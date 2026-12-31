@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour DApp</title>
+    <link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+    <div class="content">
+        <div class="register">
+            <h1>Welcome to our Tour</h1>
+            <p>for participate to "Tour" please first register (it will cost 1 ETH):</p>
+            <button id="connect_wallet">Connect Wallet</button>
+            <button type="button" id="register">Register</button>
+        </div>
+
+        <div class="awake">
+            <h3>if you sure that you can come to our Tour click on awake Else click cancel for payback.</h3>
+            <p>( Note: This action is performed only once and is not repeatable )</p>
+            <button id="awake">Awake</button>
+            <button id="cancel">Cancel</button>
+        </div>
+    </div>
+
+    <div class="admin">
+        <h2>Admin Panel:</h2>
+        <button id="pay_share">Pay Share</button>
+        <p>Enter amount for withdraw collected Ethereum:</p>
+        <input type="text" id="withdraw_eth_amount" placeholder="Enter ETH value" maxlength="3"/>
+        <button id="withdraw">Withdraw</button>
+    </div>
+
+    <script src="https://unpkg.com/@metamask/detect-provider/dist/detect-provider.min.js"></script>
+    <script src="./js/jquery-4.0.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.16.0/dist/ethers.umd.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

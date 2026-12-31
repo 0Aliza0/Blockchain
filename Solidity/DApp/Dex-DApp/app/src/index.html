@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=chrom" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Staking</title>
+	<link href="css/style.css" rel="stylesheet"/>
+    <!--Material CDN-->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Sharp" rel="stylesheet"/>
+  </head>
+  <body>
+
+
+	<div class="header">
+
+		<div>
+			<button id="walletconnect" type="button" class="btn btn-Warning">Connect Wallet</button>
+			<h5 class="account" id="current_account"></h5>
+		</div>
+		
+
+		<div class="top">
+			<div class="logo">
+			  <img src="images/ether.gif" alt="logo" />
+			  <h2><span class="warning">Simple</span><span class="danger">Dex</span></h2>
+			</div>
+		</div>
+
+	</div>
+
+
+	<div class="container">
+	
+
+    <!------------------ASIDE MENU------------------------->
+	<aside>
+
+		<div class="sidebar">
+
+			<a href="#">
+				<span class="material-icons-sharp"> pix </span>
+				<h3>Hello-dapp</h3>
+			</a>
+
+			<a href="#">
+				<span class="material-icons-sharp"> pix </span>
+				<h3>Web3-test</h3>
+			</a>
+
+			<a href="#">
+				<span class="material-icons-sharp"> how_to_vote </span>
+				<h3>Vote</h3>
+			</a>
+
+			<a href="#">
+				<span class="material-icons-sharp"> pix </span>
+				<h3>Tour</h3>
+			</a>
+			
+			<a href="#">
+				<span class="material-icons-sharp"> volunteer_activism </span>
+				<h3>Charity</h3>
+			</a>
+
+			<a href="#">
+				<span class="material-icons-sharp"> pix </span>
+				<h3>ICO</h3>
+			</a>
+		
+			<a href="#">
+				<span class="material-icons-sharp"> insights </span>
+				<h3>Staking</h3>
+			</a>
+			
+			<a href="#" class="active">
+				<span class="material-icons-sharp">currency_exchange</span>
+				<h3>Dex</h3>
+			</a>
+
+			<a href="#">
+				<span class="material-icons-sharp"> pix </span>
+				<h3>Real Estate</h3>
+			</a>
+
+			<a href="#">
+				<span class="material-icons-sharp"> pix </span>
+				<h3>Auction</h3>
+			</a>
+			
+			<a href="#">
+				<span class="material-icons-sharp"> pix </span>
+				<h3>NFT Marketplace</h3>
+			</a>
+			
+		</div>
+	</aside>
+	
+	
+	<main>
+
+		<div class="insights">
+		
+			<!--------- leftBox -->
+			<div class="leftBox midle">
+			  	<span class="material-icons-sharp midle">attach_money</span>
+				<div>
+					<h3 class="midle">Liquidity TKA</h3>
+					<h4 id="liq_token_a_bal">*</h4>
+				</div>
+			</div>
+			
+			<!---------- midleBox ------>
+			<div class="midleBox midle">
+			<span class="material-icons-sharp midle">attach_money</span>
+				<div>
+					<h3 class="midle">Liquidity TKB</h3>
+				  	<h4 id="liq_token_b_bal">*</h4>
+			  	</div>
+			</div> 
+
+			<!---------- rightBox ------>
+			<div class="rightBox midle">
+				<span class="material-icons-sharp midle">attach_money</span>
+				<div>
+					<h3 class="midle">Swap Rate</h3>
+				  	<h4 id="swap_rate">*</h4>
+			  	</div>
+			</div>
+			
+		</div> <!--END of insights-->
+		
+		
+		<div class="actions">
+			
+			<!--------- Liquidity --------->
+			<div class="actionBox">
+				<h2>Add Liquidity</h2>
+				<small class="text-muted">pay some amount of Token Pairs as liquidity.</small>
+				<form>
+					<select id="liq_token_a_address"></select>
+					<input id="liq_token_a_amount" type="text" oninput="liqFromAmountChanged(this)"></br></br>				
+					
+					<select id="liq_token_b_address"></select>
+					<input id="liq_token_b_amount" type="text" oninput="liqToAmountChanged(this)"></br></br>
+					
+					<button id="add_liquidity" type="button">Supply</button>
+				</form>
+			</div>
+
+			<!---------- Swap ---------->
+			<div class="actionBox">
+				<h2>Swap tokens</h2>
+				<small class="text-muted">get some amount of one token, and give another token.</small>
+				<form>
+					<select id="swap_from_address" onChange="swapFromTokenChanged(this);"></select>
+					<input id="swap_from_amount" type="text" oninput="swapFromAmountChanged(this)"><br>
+					<small id="user_from_ballance" class="text-muted">Balance:</small><br>
+					
+					<select id="swap_to_address" onChange="swapToTokenChanged(this);"></select>
+					<input id="swap_to_amount" type="text" oninput="swapToAmountChanged(this)"><br>
+					<small id="user_to_ballance" class="text-muted">Balance:</small><br>
+
+					<button id="swap" type="button">Swap</button>
+				</form>
+			</div>
+			
+		</div> <!--END of actions-->
+		
+		
+	</main> <!--END of main-->
+
+	</div> <!--END OF container-->
+
+	<script src="https://unpkg.com/@metamask/detect-provider/dist/detect-provider.min.js"></script>
+	<script src="./js/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.16.0/dist/ethers.umd.min.js"></script>
+	<script src="./js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+*{
+    font-family: tahoma,sans-serif;
+    color:rgb(233, 159, 159);
+
+}
+body{
+    background: url(../images/bg.png) repeat;
+
+}
+.content{
+    background-color: rgb(31, 123, 146);
+    text-align: center;
+    border-radius: 20px;
+    margin:20px;
+    padding: 1px;
+    padding-bottom: 25px;
+}
+button{
+    cursor: pointer;
+    padding:20px;
+    border-radius: 8px;
+    background-color: rgb(7, 53, 180);
+    border:none;
+}
+input{
+    padding: 18px;
+    border:2px solid rgb(7, 53, 180);
+    border-radius: 8px;
+    outline: none;
+}
+::placeholder{
+    color:rgb(229, 173, 173);
+}
+.admin{
+    background-color: rgb(31, 123, 146);
+    text-align: center;
+    border-radius: 20px;
+    margin:20px;
+    margin-top:40px;
+    padding: 1px;
+    padding-bottom: 25px;
+}

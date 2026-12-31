@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=chrom" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>DeFi</title>
+	<link href="css/style.css" rel="stylesheet"/>
+    <!--Material CDN-->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Sharp" rel="stylesheet"/>
+  </head>
+  <body>
+
+	<div class="container">
+	
+    <!------------------ASIDE MENU------------------------->
+	<aside>
+	
+		<div class="top">
+		  <div class="logo">
+			<img src="images/ether.gif" alt="logo" />
+			<h2>De<span class="danger">Fi</span></h2>
+		  </div>
+		</div>
+
+		<div class="sidebar">
+		
+			<a href="#">
+				<span class="material-icons-sharp"> pix </span>
+				<h3>Web3 test</h3>
+			</a>
+
+			<a href="#">
+				<span class="material-icons-sharp"> waving_hand </span>
+				<h3>Hello Dapp</h3>
+			</a>
+
+			<a href="#">
+				<span class="material-icons-sharp"> how_to_vote </span>
+				<h3>Vote</h3>
+			</a>
+
+			<a href="#">
+				<span class="material-icons-sharp"> explore </span>
+				<h3>Travel Agency</h3>
+			</a>
+
+			<a href="#">
+				<span class="material-icons-sharp"> paid </span>
+				<h3>ERC-20 Token</h3>
+			</a>
+		  
+			<a href="#" class="active">
+				<span class="material-icons-sharp"> storefront </span>
+				<h3>ICO</h3>
+			</a>
+
+			<a href="#">
+				<span class="material-icons-sharp"> volunteer_activism </span>
+				<h3>Charity</h3>
+			</a>
+			
+			<a href="#">
+				<span class="material-icons-sharp"> local_mall </span>
+				<h3>NFT Marketplace</h3>
+			</a>
+
+			<a href="#">
+				<span class="material-icons-sharp"> sell </span>
+				<h3>Auction</h3>
+			</a>
+
+			<a href="#">
+				<span class="material-icons-sharp">currency_exchange</span>
+				<h3>Dex</h3>
+			</a>
+
+			<a href="#">
+				<span class="material-icons-sharp"> account_balance </span>
+				<h3>Staking</h3>
+			</a>
+
+		</div>
+	</aside>
+	<!------------------End of ASIDE MENU------------------------->
+	
+	
+	<main>
+	
+		<h1>DeFi Platform</h1>
+		<br>
+		<!--h3>Hold your token and get rewards by our stackingReward Token.</h3-->
+		
+		<div class="insights">
+		
+			<!--------- Holders -->
+			<div class="investors">
+			  <span class="material-icons-sharp">people</span>
+				<div class="middle">
+				  <div class="left">
+					<h3>Holders</h3>
+					<h1 id="holders_count">15</h1>
+				  </div>
+				</div>
+				<small class="text-muted">Accounts that have purchased Tokens</small>
+			</div>
+			
+			<!---------- Total Supply ------>
+			<div class="staked">
+			<span class="material-icons-sharp">attach_money</span>
+			  <div class="middle">
+				<div class="left">
+				  <h3>Total Supply</h3>
+				  <h1 id="totalsupply">100,000,000</h1>
+				</div>
+			  </div>
+			  <small class="text-muted">Total number of Tokens</small>
+			</div> 
+
+			<!---------- Remained Tokens ------>
+			<div class="reward">
+			  <span class="material-icons-sharp">account_balance_wallet</span>
+				<div class="middle">
+				  <div class="left">
+					<h3>Remained Tokens</h3>
+					<h1 id="remained_tokens">99,000,000</h1>
+				  </div>
+				</div>
+				<small class="text-muted">Tokens remained in ICO</small>
+			</div>
+			
+		</div> <!--END of insights-->
+		
+
+		
+		<div class="actions">
+
+			<!---------- Airdrop ---------->
+			<div>
+				
+				<h2>Airdrop</h2>
+				<span> Time to get your 100 free Tokens: </span>
+				<H2 id="ico_timer" style="text-align: center;">(h : m : s)</H2>
+			  <button id="getAirdrop" type="button" class="btn btn-success" style="width: 100%;">Claim Airdrop</button>
+			</div>
+
+
+			<!--------- Buy --------->
+			<div>
+				<h2>Purchase some Tokens</h2>
+				<h3>Price: <small id="token_price"> 0.001 Eth</small></h3>
+				<form>
+					<input id="buy_token_amount" type="text" placeholder="How many tokens...">
+					<button id="buy" type="button" class="btn btn-success">Purchase</button>
+				</form>
+			</div>
+			
+
+			<!--------- Activate --------->
+			<div>
+				<h2>Airdrop Deadline <small> (Admin)</small></h2>
+				<form>
+					<input id="days_amount" type="text" name="days" placeholder="How many days...">
+					<button id="activate" type="button" class="btn btn-Info">Activate</button>
+					<button id="deactivate" type="button" class="btn btn-Warning">Deactivate</button>
+				</form>
+			</div>
+			
+
+			<!--------- Balance Management --------->
+			<div>
+				<h2>ICO Balance Management <small> (Admin)</small></h2>
+				<small id="ico_eth_balance">100.001 Eth</small>
+				<br>
+				<small id="ico_token_balance">1,000,000,000 MTK</small>
+
+				<form>
+					<input id="deposit_token_amount" type="text" placeholder="How many tokens...">
+					<button id="deposit_token" type="button" class="btn btn-Info">Deposit Tokens</button>
+					<button id="withdraw_token" type="button" class="btn btn-Warning">Withdraw Tokens</button>
+				</form>
+
+				<form>
+					<input id="withdraw_eth_amount" type="text" placeholder="How many ethers...">
+					<button id="withdraw_eth" type="button" class="btn btn-Info">Withdraw Ethers</button>
+				</form>
+				
+			</div>
+			
+		</div> <!--END of actions-->
+		
+		
+	</main> <!--END of main-->
+
+
+	<!------------------RIGHT------------------------->
+	<div class="right">
+
+		<div class="analytics">
+
+			<h2>Your Analytics</h2>
+
+			<div class="item">
+				<span class="material-icons-sharp">person_outline</span>
+				<div class="right">
+					<div class="info">
+						<small id="current_account">0xAf</small>
+					</div>
+				</div>
+			</div>
+			
+			<div class="item">
+				<span class="material-icons-sharp">account_balance_wallet</span>
+				<div class="right">
+					<div class="info">
+						<h3>Tokens: </h3>
+					</div>
+					<span><small id="user_tokens">1,000 MTK</small></span>
+				</div>
+			</div>
+		  
+		</div>
+		
+    </div> <!--END OF Right-->
+	
+</div> <!--END OF container-->
+
+<script src="https://unpkg.com/@metamask/detect-provider/dist/detect-provider.min.js"></script>
+<script src="./js/jquery-4.0.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/ethers@6.16.0/dist/ethers.umd.min.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
